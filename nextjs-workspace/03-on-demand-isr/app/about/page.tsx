@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata = {title:'About us', description:'Learn about the Everyday Tools store and its product range.'};
+export default function About(){return <article className="max-w-2xl space-y-4"><h1 className="text-3xl font-bold">About Everyday Tools</h1><p>We bring together practical products for gardening, home maintenance and everyday hobbies.</p><h2 className="text-xl font-semibold">Our approach</h2><p>Choose tools based on the job, compare specifications and maintain them for longer service.</p><p className="font-mono text-xs">Generated at: {new Date().toISOString()}</p></article>}

@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+export const metadata: Metadata = {title:'Garden and workshop buying guide', description:'How to choose a leaf rake, garden cart, hammer and saw.'};
+export default function Guide(){return <article className="max-w-2xl space-y-5"><h1 className="text-3xl font-bold">Garden and workshop buying guide</h1><h2 className="text-xl font-semibold">Garden tools</h2><p>A leaf rake gathers loose leaves; a garden cart helps move soil and supplies.</p><h2 className="text-xl font-semibold">Workshop essentials</h2><p>Choose a hammer suited to the task and a saw appropriate for the material. Follow manufacturer safety instructions.</p><Link className="underline text-sky-700" href="/products" prefetch={false}>View current prices</Link><p className="font-mono text-xs">Generated at: {new Date().toISOString()}</p></article>}
